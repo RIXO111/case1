@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="monospace">
+<rect width="1200" height="700" fill="#0e1826"/>
+<text x="44" y="56" fill="#bfb499" font-size="20" letter-spacing="3">SECURITY REVIEW</text>
+<g transform="translate(300,350)">
+<path d="M0 -150 L130 -105 L130 40 C130 120 70 165 0 195 C-70 165 -130 120 -130 40 L-130 -105 Z" fill="#152a46" stroke="#e8c45a" stroke-width="5"/>
+<path d="M-55 10 l40 45 l80 -95" fill="none" stroke="#e8c45a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(560,180)" font-size="20" fill="#9fb2cf">
+<g fill="#e8c45a"><circle cx="12" cy="0" r="9"/></g><text x="34" y="6">حصر المتورطين</text>
+<g transform="translate(0,55)"><g fill="#e8c45a"><circle cx="12" cy="0" r="9"/></g><text x="34" y="6">مراجعة الأدلة والتسجيلات</text></g>
+<g transform="translate(0,110)"><g fill="#e8c45a"><circle cx="12" cy="0" r="9"/></g><text x="34" y="6">التحقق من الارتباط بالعصابة</text></g>
+<g transform="translate(0,165)"><g fill="#e8c45a"><circle cx="12" cy="0" r="9"/></g><text x="34" y="6">الإجراءات القانونية</text></g>
+<g transform="translate(0,220)"><g fill="#e8c45a"><circle cx="12" cy="0" r="9"/></g><text x="34" y="6">متابعة مستمرة</text></g>
+</g>
+<g stroke="#bfb499" stroke-opacity=".6" stroke-width="2" fill="none"><path d="M40 40 h26 M40 40 v26"/><path d="M1160 40 h-26 M1160 40 v26"/><path d="M40 660 h26 M40 660 v-26"/><path d="M1160 660 h-26 M1160 660 v-26"/></g>
+</svg>
